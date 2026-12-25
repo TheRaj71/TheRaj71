@@ -112,7 +112,7 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 
 <!-- HITS Counter -->
 <div align="center" style="margin: 20px 0;">
-  <img src="https://komarev.com/ghpvc/?username=TheRaj71&color=ff0000&label=HITS&style=for-the-badge" alt="HITS" />
+  <img src="https://komarev.com/ghpvc/?username=TheRaj71&color=ff0000&label=TOTAL+PROFILE+VISITS&style=for-the-badge" alt="Total Profile Visits" />
 </div>
 
 <img height="120" alt="Thanks for visiting my profile" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
