@@ -14,7 +14,7 @@ jobs:
   tulkun:
     runs-on: ubuntu-latest
     steps:
-      - uses: PramudithaN/git-tulkun@v1
+      - uses: PramudithaN/git-tulkun@main
         with:
           view: breach
           window: rolling
