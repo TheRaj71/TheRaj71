@@ -87,6 +87,18 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 ![](https://github-readme-streak-stats.herokuapp.com/?user=theraj71&theme=blue-green&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=theraj71&theme=blue-green&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
+# 🕯️ Commit Candles
+
+<div align="center">
+  <img src="./chart-year.svg" width="100%" alt="52-week contribution candlestick chart" />
+  <br />
+  <sub><em>52-week view — one candle per week, rolling year</em></sub>
+  <br /><br />
+  <img src="./chart-daily.svg" width="100%" alt="180-day daily contribution candlestick chart" />
+  <br />
+  <sub><em>Daily view — 180 daily candles (trailing 7-day total as price, daily commits as volume)</em></sub>
+</div>
+
 # 🏗️ GitHub 3D Contribution Graph: <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/398b19b1-9aae-4c1f-8bc0-d172a2c08d68" width="45">
 
 <div align="center">
