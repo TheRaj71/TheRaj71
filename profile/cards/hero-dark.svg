@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="TheRaj71 GitHub native dark profile card">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <!-- Native GitHub Box -->
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- File-style Header Bar -->
+  <path d="M 1 6.5 A 5.5 5.5 0 0 1 6.5 1 L 1193.5 1 A 5.5 5.5 0 0 1 1199 6.5 L 1199 40 L 1 40 Z" fill="#161b22" />
+  <line x1="1" y1="40" x2="1199" y2="40" stroke="#30363d" stroke-width="1" />
+
+  <text x="20" y="25" class="mono" font-size="12.5" fill="#8b949e">theraj71@arch — fastfetch</text>
+  <text x="1180" y="25" text-anchor="end" class="mono" font-size="12" fill="#8b949e">nvim · hyprland</text>
+
+  <!-- Left: Official Arch Linux Vector Logo -->
+  <g transform="translate(106, 78) scale(0.52)">
+    <path fill="#38bdf8" d="M128 0C116.6 27.9 109.7 46.2 97.1 73.2c7.8 8.3 17.3 17.9 32.8 28.8-16.6-6.8-27.9-13.7-36.4-20.8C77.3 115.1 51.9 163.4 0 256c40.8-23.5 72.4-38 101.8-43.6-1.3-5.4-2-11.3-1.9-17.4l.1-1.3c.7-26.9 14.7-47.6 31.3-46.2 16.6 1.4 29.4 24.4 28.7 51.3-.1 4.9-.8 9.6-1.9 14 29 5.7 60.2 20.1 100.3 43.2-7.9-14.6-14.9-27.7-21.7-40.2-10.6-8.2-21.6-18.9-44.2-30.5 15.5 4 26.6 8.7 35.2 13.9C159.4 72.2 153.9 55.4 128 0z" />
+  </g>
+  <text x="172" y="252" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#8b949e">@TheRaj71</text>
+
+  <!-- Vertical Divider -->
+  <line x1="340" y1="68" x2="340" y2="276" stroke="#21262d" stroke-width="1" />
+
+  <!-- Right: Clean System & Engineering Spec -->
+  <text x="380" y="96" class="mono" font-size="15" font-weight="600" fill="#38bdf8">theraj71</text>
+  <text x="458" y="96" class="mono" font-size="15" fill="#8b949e">@</text>
+  <text x="472" y="96" class="mono" font-size="15" font-weight="600" fill="#e6edf3">arch</text>
+  <line x1="380" y1="112" x2="1164" y2="112" stroke="#21262d" stroke-width="1" />
+
+  <g class="mono" font-size="13.5">
+    <text x="380" y="144" fill="#38bdf8" font-weight="600">os</text>
+    <text x="480" y="144" fill="#e6edf3">Arch Linux · Hyprland</text>
+
+    <text x="380" y="174" fill="#38bdf8" font-weight="600">editor</text>
+    <text x="480" y="174" fill="#e6edf3">Neovim</text>
+
+    <text x="380" y="204" fill="#38bdf8" font-weight="600">langs</text>
+    <text x="480" y="204" fill="#e6edf3">Rust · Go · C++ · TypeScript · Python</text>
+
+    <text x="380" y="234" fill="#38bdf8" font-weight="600">focus</text>
+    <text x="480" y="234" fill="#e6edf3">Algorithms · System Design · SaaS</text>
+
+    <text x="380" y="264" fill="#38bdf8" font-weight="600">repos</text>
+    <text x="480" y="264" fill="#8b949e">Private by default — public when ready</text>
+  </g>
+</svg>
