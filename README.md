@@ -87,7 +87,7 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 ![](https://github-readme-streak-stats.herokuapp.com/?user=theraj71&theme=blue-green&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=theraj71&theme=blue-green&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
-# 🕯️ Commit Candles
+# <img src="./profile/cards/candles-icon.svg" alt="Candles" width="30" height="30" align="absmiddle" /> Commit Candles
 
 <div align="center">
   <img src="./chart-year.svg" width="100%" alt="52-week contribution candlestick chart" />
