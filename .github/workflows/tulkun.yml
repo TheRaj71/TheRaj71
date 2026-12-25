@@ -1,0 +1,22 @@
+name: Update Tulkun
+
+on:
+  schedule:
+    - cron: "0 12 */3 * *" # Every 3 days to conserve Actions minutes
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  tulkun:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: PramudithaN/git-tulkun@v1
+        with:
+          view: breach
+          window: rolling
+          branch: tulkun
+          token: ${{ github.token }}

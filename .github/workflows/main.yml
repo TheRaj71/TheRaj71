@@ -2,7 +2,7 @@ name: Generate Snake Contribution Graph
 
 on:
   schedule:
-    - cron: "0 0 * * *"  # Run daily at midnight
+    - cron: "0 0 */3 * *"  # Every 3 days at midnight UTC
   workflow_dispatch:
 
 jobs:

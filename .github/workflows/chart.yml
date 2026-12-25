@@ -1,7 +1,7 @@
 name: github candles
 on:
   schedule:
-    - cron: "0 15 * * *"   # daily 00:00 KST — change for your timezone
+    - cron: "0 15 * * 0"   # weekly (Sundays 15:00 UTC / 20:30 IST)
   workflow_dispatch:
   push:
     branches: [main]
