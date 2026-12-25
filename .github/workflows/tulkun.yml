@@ -2,7 +2,7 @@ name: Update Tulkun
 
 on:
   schedule:
-    - cron: "0 12 */3 * *" # Every 3 days to conserve Actions minutes
+    - cron: "0 12 */3 * *" # Every 3 days
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,5 +18,31 @@ jobs:
         with:
           view: breach
           window: rolling
-          branch: tulkun
+          commit: "false"
           token: ${{ github.token }}
+
+      - name: Remove bottom HUD text from GIF
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gifsicle
+          gifsicle --crop 0,0-480,549 --logical-screen 480x549 -i tulkun/tulkun.gif -o tulkun/tulkun-clean.gif
+          mv tulkun/tulkun-clean.gif tulkun/tulkun.gif
+
+      - name: Publish to tulkun branch
+        env:
+          TULKUN_TOKEN: ${{ github.token }}
+        run: |
+          rm -f tulkun/preview.html
+          remote_url="https://x-access-token:${TULKUN_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          work_dir="$RUNNER_TEMP/tulkun-publish"
+          rm -rf "$work_dir"
+          mkdir -p "$work_dir/tulkun"
+          cp tulkun/tulkun.gif tulkun/tulkun.webp tulkun/share-card.webp "$work_dir/tulkun/"
+          cd "$work_dir"
+          git init -q
+          git checkout -q --orphan tulkun
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tulkun/tulkun.gif tulkun/tulkun.webp tulkun/share-card.webp
+          git commit -q -m "chore: update Tulkun (no HUD)"
+          git push -f "$remote_url" "tulkun:tulkun"
