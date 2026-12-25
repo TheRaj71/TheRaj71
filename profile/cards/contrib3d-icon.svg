@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" role="img" aria-label="3D Contribution Graph">
+  <style>
+    @keyframes riseA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.4px); } }
+    @keyframes riseB { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(0.5px); } }
+    .col-a { animation: riseA 2.2s ease-in-out infinite; }
+    .col-b { animation: riseB 2.2s ease-in-out infinite 0.3s; }
+    @media (prefers-reduced-motion: reduce) { .col-a, .col-b { animation: none; } }
+  </style>
+  <!-- Left isometric bar -->
+  <g class="col-a">
+    <polygon points="9,12 14,14.8 9,17.6 4,14.8" fill="#56d364" />
+    <polygon points="4,14.8 9,17.6 9,26 4,23.2" fill="#2ea043" />
+    <polygon points="14,14.8 9,17.6 9,26 14,23.2" fill="#196c2e" />
+  </g>
+  <!-- Center tall isometric bar -->
+  <g class="col-b">
+    <polygon points="16,5 21,7.8 16,10.6 11,7.8" fill="#7ee787" />
+    <polygon points="11,7.8 16,10.6 16,25 11,22.2" fill="#3fb950" />
+    <polygon points="21,7.8 16,10.6 16,25 21,22.2" fill="#238636" />
+  </g>
+  <!-- Right isometric bar -->
+  <g class="col-a">
+    <polygon points="23,14 28,16.8 23,19.6 18,16.8" fill="#56d364" />
+    <polygon points="18,16.8 23,19.6 23,27 18,24.2" fill="#2ea043" />
+    <polygon points="28,16.8 23,19.6 23,27 28,24.2" fill="#196c2e" />
+  </g>
+</svg>

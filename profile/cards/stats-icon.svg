@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" role="img" aria-label="GitHub Stats">
+  <style>
+    @keyframes barA { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+    @keyframes barB { 0%, 100% { transform: scaleY(0.65); } 50% { transform: scaleY(1); } }
+    @keyframes barC { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.45); } }
+    .b1 { transform-origin: 7px 27px; animation: barA 1.8s ease-in-out infinite; }
+    .b2 { transform-origin: 16px 27px; animation: barB 1.8s ease-in-out infinite 0.2s; }
+    .b3 { transform-origin: 25px 27px; animation: barC 1.8s ease-in-out infinite 0.4s; }
+    @media (prefers-reduced-motion: reduce) { .b1, .b2, .b3 { animation: none; } }
+  </style>
+  <line x1="3" y1="27" x2="29" y2="27" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" />
+  <rect x="4.5" y="13" width="5" height="14" rx="1.5" fill="#38bdf8" class="b1" />
+  <rect x="13.5" y="6" width="5" height="21" rx="1.5" fill="#eab308" class="b2" />
+  <rect x="22.5" y="10" width="5" height="17" rx="1.5" fill="#3fb950" class="b3" />
+</svg>

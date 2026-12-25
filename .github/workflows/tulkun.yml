@@ -2,7 +2,7 @@ name: Update Tulkun
 
 on:
   schedule:
-    - cron: "0 12 */3 * *" # Every 3 days
+    - cron: "0 12 * * *" # Daily at 12:00 UTC
   workflow_dispatch:
   push:
     branches: [main]
