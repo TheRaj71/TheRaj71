@@ -52,11 +52,13 @@
 
 # About Me <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50">
 
-4th year Computer Science & Engineering student from Bihar, India. I learn best by taking things apart — digging into **operating systems**, low-level internals, and building tools from scratch instead of treating the stack as a black box.
-
-### How I Build
-
-Most of my experiments start in private repos while I break things, benchmark ideas, and figure out what actually works. When a project turns into something clean and genuinely useful, I open it up.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg" />
+    <img src="./profile/cards/about-dark.svg" alt="The Raj Chronicle - About Me" width="100%" />
+  </picture>
+</div>
 
 <br>
 <div align="center">
@@ -104,6 +106,9 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 
 </div>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+</p>
 
 <!-- HITS Counter -->
 <div align="center" style="margin: 20px 0;">
@@ -111,10 +116,6 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 </div>
 
 <img height="120" alt="Thanks for visiting my profile" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
-
-<p align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer&width=100"/>
