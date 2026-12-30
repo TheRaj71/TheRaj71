@@ -74,7 +74,7 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 <br>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2ZzMjNhZnM3bjllcGY0OTA5bDNwdHF1ZXlzN2poemc3bGdjZTJ6MiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/ZWxJHqdKJci96bqboG/giphy.gif" width="400" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2ZzMjNhZnM3bjllcGY0OTA5bDNwdHF1ZXlzN2poemc3bGdjZTJ6MiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/ZWxJHqdKJci96bqboG/giphy.gif" width="280" />
 </div>
 
 </div>
