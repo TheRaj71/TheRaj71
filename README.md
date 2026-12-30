@@ -63,7 +63,7 @@
 <br>
 <div align="center">
 
-## <img src="https://media.giphy.com/media/Yn5ofU6X8rt0b0UsjO/giphy.gif" alt="Contact" width="44" height="44" align="absmiddle" /> Contact <img src="https://media.giphy.com/media/Yn5ofU6X8rt0b0UsjO/giphy.gif" alt="Contact" width="44" height="44" align="absmiddle" />
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Incoming%20Envelope.webp" alt="Contact" width="28" height="28" align="absmiddle" /> Contact <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Incoming%20Envelope.webp" alt="Contact" width="28" height="28" align="absmiddle" />
 
 Open to systems engineering roles, OS/low-level collaborations, or talking shop about architecture and products.
 
@@ -74,7 +74,7 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 <br>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/ZTonCf6Fv4VKpD2UKy/giphy.gif" width="280" />
+  <img src="https://media.giphy.com/media/Yn5ofU6X8rt0b0UsjO/giphy.gif" width="340" />
 </div>
 
 </div>
