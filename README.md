@@ -74,7 +74,7 @@ Open to systems engineering roles, OS/low-level collaborations, or talking shop 
 <br>
 
 <div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3b4607a1-1cc6-41f1-926f-892ae880e7a5" width="400" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2ZzMjNhZnM3bjllcGY0OTA5bDNwdHF1ZXlzN2poemc3bGdjZTJ6MiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/ZWxJHqdKJci96bqboG/giphy.gif" width="400" />
 </div>
 
 </div>
